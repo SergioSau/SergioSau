@@ -4,11 +4,27 @@
 
 ---
 
+
 ## 🚀 About Me
 
-- Passionate about building APIs, automating tasks, and designing clean and maintainable code.  
-- I love learning new technologies and improving my problem-solving skills.  
-- Currently, working on side projects to expand my backend and mobile dev portfolio.  
+I’m a software engineer with 7+ years of experience building backend systems, integrating hardware devices, and developing mobile applications. I specialize in **Java**, **Spring Boot**, and **Android**, with a strong background in **Point-of-Sale (POS) technologies**.
+
+I enjoy creating clean, maintainable, and scalable solutions — whether it's an API, a microservice, an Android app, or a full POS flow integrating hardware.
+
+---
+
+## 🧾 Experience in POS Systems
+
+I have hands-on experience working with **retail POS platforms**, including:
+
+- Building POS modules in **Java** and **Java Swing**.
+- Integrating **electronic payment terminals** (Verifone, Ingenico).
+- Interfacing with scanners, receipt printers, scales, and other peripherals.
+- Improving transaction reliability and ensuring PCI-compliant workflows.
+- Debugging low-level device communication (serial, USB, Bluetooth).
+- Working with enterprise retail systems such as **Toshiba POS**.
+
+This experience allows me to build or troubleshoot complete payment flows — from UI triggers to backend processing and hardware responses.
 
 ---
 
